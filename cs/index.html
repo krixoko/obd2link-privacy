@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Zásady ochrany osobních údajů</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Zásady ochrany osobních údajů">
     <a href="#controller">Správce údajů</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Údaje v aplikaci</h2>
-    <p>OBD2Link zpracovává údaje z adaptéru, např. VIN, kódy závad, měření a časové údaje. Zprávy, vybrané záznamy, údaje o vozidlech a údržbě a nastavení ukládá místně. Právním základem je čl. 6 odst. 1 písm. b GDPR. Aplikace nevyžaduje účet a neobsahuje reklamní ani analytická SDK. Aplikace tyto údaje automaticky neodesílá vývojáři.</p>
+    <p>OBD2Link zpracovává údaje z adaptéru, např. VIN, kódy závad, měření a časové údaje. Zprávy, vybrané záznamy, údaje o vozidlech a údržbě a nastavení ukládá místně. Právním základem je čl. 6 odst. 1 písm. b GDPR. Aplikace nevyžaduje účet a neobsahuje reklamní SDK. Aplikace tyto údaje automaticky neodesílá vývojáři.</p>
+    <h3 id="translation">Volitelný překlad popisů chybových kódů</h3>
+    <p>Po stažení jazykového balíčku překládá Google ML Kit Translate v zařízení pouze popisy, možné příčiny a příznaky z veřejného katalogu. Aplikace překladové službě neposílá údaje o vozidle, identifikační čísla vozidla (VIN) ani vámi zadané texty.</p>
+    <p>Google prostřednictvím HTTPS získává informace o zařízení a aplikaci, identifikátory instalace, technické údaje o používání, výkonu a diagnostice a zdrojový a cílový jazyk. Používá je k poskytování a konfiguraci služby, diagnostice chyb a analýze používání. ML Kit využívá ke konfiguraci a diagnostice Firebase Installations a Firebase Remote Config.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Pro kontrolu ojetého vozu můžete vybrat až čtyři obrázky pomocí výběru fotografií pro Android. Aplikace je zpracuje lokálně a vloží je s vašimi poznámkami do uloženého PDF. Neuchovává žádnou samostatnou trvalou kopii snímků. Příjemci PDF mohou vidět obrázky a poznámky.</p>
     <h2 id="storage">Uchovávání a export</h2>
+    <p>Pro kontrolu ojetého vozu můžete vybrat až čtyři obrázky pomocí výběru fotografií pro Android. Aplikace je zpracuje lokálně a vloží je s vašimi poznámkami do uloženého PDF. Neuchovává žádnou samostatnou trvalou kopii snímků. Příjemci PDF mohou vidět obrázky a poznámky.</p>
     <p>Zprávy, záznamy a servisní kniha jsou mimo automatické zálohy Androidu. Nastavení může záloha zařízení zahrnout. Interní údaje odstraníte vymazáním úložiště aplikace. Při exportu textu, CSV nebo PDF má k souboru přístup zvolená služba či příjemce. Exportované kopie smažte zvlášť.</p>
+    <h3 id="automatic-backup">Automatické zálohy</h3>
+    <p>Můžete naplánovat šifrované zálohy do zvolené složky. Je-li složka v cloudu, může poskytovatel ukládat šifrované soubory. Aplikace chrání heslo místně pomocí Android Keystore. Plán lze v aplikaci vypnout. Externí zálohy včetně kopií v cloudu odstraňte samostatně.</p>
 
 
     <p id="crash-log">Aplikace ukládá poslední záznam o pádu místně mimo automatické zálohování Androidu. V kontrole připojení jej můžete smazat nebo připojit při kopírování zprávy pro podporu. Aplikace záznam automaticky neodesílá.</p>

@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Politică de confidențialitate</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Politică de confidențialitate">
     <a href="#controller">Operatorul de date</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Datele din aplicație</h2>
-    <p>OBD2Link prelucrează datele vehiculului furnizate de adaptor, precum VIN-ul, codurile de eroare, măsurătorile și marcajele temporale. Aplicația salvează local rapoartele, înregistrările alese, fișele de vehicul și întreținere și setările. Temeiul este art. 6 alin. (1) lit. b din RGPD. Aplicația nu are nevoie de cont și nu include SDK-uri publicitare sau de analiză. Aplicația nu trimite automat aceste date dezvoltatorului.</p>
+    <p>OBD2Link prelucrează datele vehiculului furnizate de adaptor, precum VIN-ul, codurile de eroare, măsurătorile și marcajele temporale. Aplicația salvează local rapoartele, înregistrările alese, fișele de vehicul și întreținere și setările. Temeiul este art. 6 alin. (1) lit. b din RGPD. Aplicația nu are nevoie de cont și nu include SDK-uri publicitare. Aplicația nu trimite automat aceste date dezvoltatorului.</p>
+    <h3 id="translation">Traducerea opțională a descrierilor codurilor de eroare</h3>
+    <p>După descărcarea pachetului lingvistic, Google ML Kit Translate traduce pe dispozitiv numai descrierile, cauzele posibile și simptomele din catalogul public. Aplicația nu trimite serviciului de traducere datele vehiculului, numere de identificare ale vehiculului (VIN) sau texte introduse de tine.</p>
+    <p>Google primește prin HTTPS informații despre dispozitiv și aplicație, identificatori de instalare, date tehnice de utilizare, performanță și diagnosticare, precum și limbile sursă și țintă. Google le folosește pentru a furniza și configura serviciul, a diagnostica erorile și a analiza utilizarea. ML Kit folosește Firebase Installations și Firebase Remote Config pentru configurare și diagnosticare.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Pentru o inspecție a mașinii uzate, puteți selecta până la patru imagini folosind selectorul de fotografii Android. Aplicația le procesează local și le încorporează cu notele dvs. în PDF-ul pe care îl salvați. Nu păstrează nicio copie permanentă separată a imaginilor. Destinatarii PDF-ului pot vedea imaginile și notele.</p>
     <h2 id="storage">Păstrare și export</h2>
+    <p>Pentru o inspecție a mașinii uzate, puteți selecta până la patru imagini folosind selectorul de fotografii Android. Aplicația le procesează local și le încorporează cu notele dvs. în PDF-ul pe care îl salvați. Nu păstrează nicio copie permanentă separată a imaginilor. Destinatarii PDF-ului pot vedea imaginile și notele.</p>
     <p>Rapoartele, înregistrările și istoricul de întreținere sunt excluse din backupul automat Android. Setările pot fi incluse în copia dispozitivului. Șterge stocarea aplicației pentru a elimina datele interne. La exportul text, CSV sau PDF, furnizorul de stocare sau destinatarul ales poate accesa fișierul. Șterge separat copiile exportate.</p>
+    <h3 id="automatic-backup">Copii de siguranță automate</h3>
+    <p>Poți programa copii de siguranță criptate într-un dosar la alegere. Dacă dosarul este în cloud, furnizorul poate stoca fișierele criptate. Aplicația protejează parola local prin Android Keystore. Poți dezactiva programarea în aplicație. Șterge separat copiile externe, inclusiv pe cele din cloud.</p>
 
 
     <p id="crash-log">Aplicația stochează pe dispozitiv ultimul jurnal de blocare, în afara copiei de rezervă automate Android. În verificarea conexiunii îl poți șterge sau atașa când copiezi raportul pentru asistență. Aplicația nu trimite jurnalul automat.</p>

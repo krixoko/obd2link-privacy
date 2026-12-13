@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Adatvédelmi tájékoztató</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Adatvédelmi tájékoztató">
     <a href="#controller">Adatkezelő</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Adatok az alkalmazásban</h2>
-    <p>Az OBD2Link az adaptertől kapott járműadatokat kezeli, például a VIN-t, hibakódokat, méréseket és időbélyegeket. A jelentéseket, kiválasztott felvételeket, jármű- és karbantartási bejegyzéseket és beállításokat helyben tárolja. A jogalap a GDPR 6. cikk (1) b) pontja. Nincs szükség fiókra, és az alkalmazásban nincs reklám- vagy elemző SDK. Az alkalmazás nem küldi el automatikusan ezeket az adatokat a fejlesztőnek.</p>
+    <p>Az OBD2Link az adaptertől kapott járműadatokat kezeli, például a VIN-t, hibakódokat, méréseket és időbélyegeket. A jelentéseket, kiválasztott felvételeket, jármű- és karbantartási bejegyzéseket és beállításokat helyben tárolja. A jogalap a GDPR 6. cikk (1) b) pontja. Nincs szükség fiókra, és az alkalmazásban nincs reklám SDK. Az alkalmazás nem küldi el automatikusan ezeket az adatokat a fejlesztőnek.</p>
+    <h3 id="translation">A hibakódok leírásának választható fordítása</h3>
+    <p>A nyelvi csomag letöltése után a Google ML Kit Translate a készüléken kizárólag a nyilvános katalógusban található leírásokat, lehetséges okokat és tüneteket fordítja le. Az alkalmazás nem küld járműadatokat, alvázszámot (VIN) vagy általad beírt szöveget a fordítószolgáltatásnak.</p>
+    <p>A Google HTTPS-kapcsolaton keresztül adatokat kap a készülékről és az alkalmazásról, továbbá telepítési azonosítókat, a használatra, teljesítményre és diagnosztikára vonatkozó műszaki adatokat, valamint a forrás- és célnyelvet. Ezeket a szolgáltatás biztosítására és beállítására, hibakeresésre és a használat elemzésére használja. Az ML Kit a beállításokhoz és a diagnosztikához a Firebase Installations és a Firebase Remote Config szolgáltatást használja.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Használt autók átvizsgálásához legfeljebb négy képet választhat ki az Android fotóválasztóval. Az alkalmazás helyben dolgozza fel őket, és a mentett PDF-fájlba ágyazza be jegyzeteivel. Nem őriz külön állandó másolatot a képekről. A PDF címzettjei láthatják a képeket és a jegyzeteket.</p>
     <h2 id="storage">Megőrzés és export</h2>
+    <p>Használt autók átvizsgálásához legfeljebb négy képet választhat ki az Android fotóválasztóval. Az alkalmazás helyben dolgozza fel őket, és a mentett PDF-fájlba ágyazza be jegyzeteivel. Nem őriz külön állandó másolatot a képekről. A PDF címzettjei láthatják a képeket és a jegyzeteket.</p>
     <p>A jelentések, felvételek és a szerviznapló kimaradnak az Android automatikus mentéséből. A készülékmentés tartalmazhatja a beállításokat. A belső adatok az alkalmazás tárhelyének törlésével távolíthatók el. Szöveg, CSV vagy PDF exportjakor a kiválasztott tárhelyszolgáltató vagy címzett hozzáférhet a fájlhoz. Az exportált példányokat külön törölje.</p>
+    <h3 id="automatic-backup">Automatikus biztonsági mentések</h3>
+    <p>A kiválasztott mappába titkosított biztonsági mentéseket ütemezhetsz. Felhőben lévő mappa esetén a szolgáltató tárolhatja a titkosított fájlokat. Az alkalmazás helyben védi a jelszót az Android Keystore segítségével. Az ütemezést az alkalmazásban kapcsolhatod ki. A külső mentéseket, köztük a felhőben lévő másolatokat külön töröld.</p>
 
 
     <p id="crash-log">Az alkalmazás az utolsó összeomlási naplót helyben tárolja, az Android automatikus biztonsági mentésén kívül. A kapcsolat ellenőrzésénél törölheted, vagy a támogatási jelentés másolásakor csatolhatod. Az alkalmazás nem küldi el automatikusan.</p>

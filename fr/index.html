@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Politique de confidentialité</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Politique de confidentialité">
     <a href="#controller">Responsable du traitement</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Données dans l’application</h2>
-    <p>OBD2Link traite les données fournies par votre adaptateur, notamment le numéro d’identification du véhicule (VIN), les codes défaut, les mesures et les horodatages. L’application conserve localement les rapports, les enregistrements choisis, les fiches de véhicule et d’entretien et les réglages. Ces fonctions relèvent de l’art. 6, par. 1, point b du RGPD. Aucun compte n’est requis et l’application ne contient aucun SDK publicitaire ou analytique. L’application ne transmet pas automatiquement ces données au développeur.</p>
+    <p>OBD2Link traite les données fournies par votre adaptateur, notamment le numéro d’identification du véhicule (VIN), les codes défaut, les mesures et les horodatages. L’application conserve localement les rapports, les enregistrements choisis, les fiches de véhicule et d’entretien et les réglages. Ces fonctions relèvent de l’art. 6, par. 1, point b du RGPD. Aucun compte n’est requis et l’application ne contient aucun SDK publicitaire. L’application ne transmet pas automatiquement ces données au développeur.</p>
+    <h3 id="translation">Traduction facultative des codes défaut</h3>
+    <p>Après le téléchargement du pack de langue, Google ML Kit Translate traduit sur l’appareil uniquement les descriptions, les causes possibles et les symptômes du catalogue public. L’application ne transmet au service de traduction ni données du véhicule, ni numéro d’identification (VIN), ni texte saisi.</p>
+    <p>Google reçoit via HTTPS des informations sur l’appareil et l’application, des identifiants d’installation, des données techniques d’utilisation, de performance et de diagnostic ainsi que les langues source et cible. Google les utilise pour fournir et configurer le service, diagnostiquer les erreurs et analyser l’utilisation. ML Kit utilise Firebase Installations et Firebase Remote Config pour la configuration et le diagnostic.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Pour une inspection de voiture d&#x27;occasion, vous pouvez sélectionner jusqu&#x27;à quatre images à l&#x27;aide du sélecteur de photos Android. L&#x27;application les traite localement et les intègre à vos notes dans le PDF que vous enregistrez. Il ne conserve aucune copie permanente distincte des images. Les destinataires du PDF peuvent voir les images et les notes.</p>
     <h2 id="storage">Conservation et export</h2>
+    <p>Pour une inspection de voiture d&#x27;occasion, vous pouvez sélectionner jusqu&#x27;à quatre images à l&#x27;aide du sélecteur de photos Android. L&#x27;application les traite localement et les intègre à vos notes dans le PDF que vous enregistrez. Il ne conserve aucune copie permanente distincte des images. Les destinataires du PDF peuvent voir les images et les notes.</p>
     <p>Les rapports, les enregistrements et le carnet d’entretien sont exclus de la sauvegarde automatique Android. Les réglages peuvent être sauvegardés avec l’appareil. Pour effacer les données internes, videz le stockage de l’application. Lors d’un export texte, CSV ou PDF, le fournisseur de stockage ou le destinataire choisi peut accéder au fichier. Supprimez séparément les copies exportées.</p>
+    <h3 id="automatic-backup">Sauvegardes automatiques</h3>
+    <p>Vous pouvez programmer des sauvegardes chiffrées dans le dossier de votre choix. S’il se trouve dans le cloud, le fournisseur peut y stocker les fichiers chiffrés. L’application protège le mot de passe localement avec Android Keystore. Vous pouvez désactiver la planification dans l’application. Supprimez séparément les sauvegardes externes, y compris les copies dans le cloud.</p>
 
 
     <p id="crash-log">L’application conserve le dernier journal de plantage sur l’appareil, hors de la sauvegarde automatique d’Android. Dans la vérification de la connexion, tu peux le supprimer ou le joindre lors de la copie du rapport d’assistance. L’application ne l’envoie pas automatiquement.</p>

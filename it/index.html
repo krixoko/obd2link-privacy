@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Informativa sulla privacy</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Informativa sulla privacy">
     <a href="#controller">Titolare del trattamento</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Dati nell’app</h2>
-    <p>OBD2Link tratta i dati del veicolo forniti dall’adattatore, come VIN, codici guasto, valori e orari. L’app conserva localmente report, registrazioni selezionate, schede dei veicoli, manutenzione e impostazioni. La base giuridica è l’art. 6, par. 1, lett. b del GDPR. L’app non richiede un account e non integra SDK pubblicitari o di analisi. L’app non invia automaticamente questi dati allo sviluppatore.</p>
+    <p>OBD2Link tratta i dati del veicolo forniti dall’adattatore, come VIN, codici guasto, valori e orari. L’app conserva localmente report, registrazioni selezionate, schede dei veicoli, manutenzione e impostazioni. La base giuridica è l’art. 6, par. 1, lett. b del GDPR. L’app non richiede un account e non integra SDK pubblicitari. L’app non invia automaticamente questi dati allo sviluppatore.</p>
+    <h3 id="translation">Traduzione facoltativa dei codici di guasto</h3>
+    <p>Dopo il download del pacchetto lingua, Google ML Kit Translate traduce sul dispositivo solo le descrizioni, le possibili cause e i sintomi del catalogo pubblico. L’app non invia al servizio di traduzione dati del veicolo, numeri di identificazione (VIN) o testi inseriti dall’utente.</p>
+    <p>Google riceve tramite HTTPS informazioni sul dispositivo e sull’app, identificatori di installazione, dati tecnici di utilizzo, prestazioni e diagnostica e le lingue di origine e destinazione. Li usa per fornire e configurare il servizio, diagnosticare errori e analizzare l’utilizzo. ML Kit usa Firebase Installations e Firebase Remote Config per la configurazione e la diagnostica.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Per un&#x27;ispezione di un&#x27;auto usata puoi selezionare fino a quattro immagini utilizzando il raccoglitore di foto di Android. L&#x27;app li elabora localmente e li incorpora con le tue note nel PDF che salvi. Non conserva alcuna copia permanente separata delle immagini. I destinatari del PDF possono vedere le immagini e le note.</p>
     <h2 id="storage">Conservazione ed esportazione</h2>
+    <p>Per un&#x27;ispezione di un&#x27;auto usata puoi selezionare fino a quattro immagini utilizzando il raccoglitore di foto di Android. L&#x27;app li elabora localmente e li incorpora con le tue note nel PDF che salvi. Non conserva alcuna copia permanente separata delle immagini. I destinatari del PDF possono vedere le immagini e le note.</p>
     <p>Report, registrazioni e registro di manutenzione sono esclusi dal backup automatico Android. Il backup del dispositivo può includere le impostazioni. Puoi eliminare i dati interni cancellando l’archivio dell’app. Se esporti testo, CSV o PDF, il servizio di archiviazione o il destinatario scelto può accedere al file. Elimina separatamente le copie esportate.</p>
+    <h3 id="automatic-backup">Backup automatici</h3>
+    <p>Puoi pianificare backup crittografati nella cartella che preferisci. Se la cartella è nel cloud, il fornitore può archiviare i file crittografati. L’app protegge la password dei backup localmente con Android Keystore. Puoi disattivare la pianificazione nell’app. Elimina separatamente i backup esterni, comprese le copie nel cloud.</p>
 
 
     <p id="crash-log">L’app conserva sul dispositivo l’ultimo registro di arresto anomalo, al di fuori del backup automatico di Android. Nella verifica della connessione puoi eliminarlo o allegarlo quando copi il rapporto di assistenza. L’app non invia il registro automaticamente.</p>

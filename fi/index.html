@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Tietosuojaseloste</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Tietosuojaseloste">
     <a href="#controller">Rekisterinpitäjä</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Sovelluksen tiedot</h2>
-    <p>OBD2Link käsittelee sovittimelta saatuja ajoneuvotietoja, kuten VIN-tunnusta, vikakoodeja, mittauksia ja aikaleimoja. Raportit, valitut tallenteet, ajoneuvo- ja huoltotiedot sekä asetukset tallentuvat paikallisesti. Oikeusperuste on GDPR:n 6 artiklan 1 kohdan b alakohta. Sovellus ei vaadi tiliä eikä sisällä mainos- tai analytiikka-SDK:ita. Sovellus ei lähetä näitä tietoja automaattisesti kehittäjälle.</p>
+    <p>OBD2Link käsittelee sovittimelta saatuja ajoneuvotietoja, kuten VIN-tunnusta, vikakoodeja, mittauksia ja aikaleimoja. Raportit, valitut tallenteet, ajoneuvo- ja huoltotiedot sekä asetukset tallentuvat paikallisesti. Oikeusperuste on GDPR:n 6 artiklan 1 kohdan b alakohta. Sovellus ei vaadi tiliä eikä sisällä mainos-SDK:ita. Sovellus ei lähetä näitä tietoja automaattisesti kehittäjälle.</p>
+    <h3 id="translation">Vikakoodien valinnainen käännös</h3>
+    <p>Kun olet ladannut kielipaketin, Google ML Kit Translate kääntää laitteellasi vain julkisen luettelon kuvaukset, mahdolliset syyt ja oireet. Sovellus ei lähetä käännöspalveluun ajoneuvotietoja, valmistenumeroita (VIN) tai kirjoittamiasi tekstejä.</p>
+    <p>Google saa HTTPS-yhteydellä tietoja laitteesta ja sovelluksesta, asennustunnisteita, teknisiä käyttö-, suorituskyky- ja diagnostiikkatietoja sekä lähde- ja kohdekielen. Google käyttää tietoja palvelun tarjoamiseen ja määrittämiseen, virheiden selvittämiseen sekä käytön analysointiin. ML Kit käyttää määrityksiin ja diagnostiikkaan Firebase Installations- ja Firebase Remote Config -palveluja.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Käytetyn auton katsastamiseen voit valita enintään neljä kuvaa Android-valokuvavalitsimella. Sovellus käsittelee ne paikallisesti ja upottaa ne muistiinpanosi kanssa tallentamaasi PDF-tiedostoon. Se ei pidä erillistä pysyvää kopiota kuvista. PDF-tiedoston vastaanottajat voivat nähdä kuvat ja muistiinpanot.</p>
     <h2 id="storage">Säilytys ja vienti</h2>
+    <p>Käytetyn auton katsastamiseen voit valita enintään neljä kuvaa Android-valokuvavalitsimella. Sovellus käsittelee ne paikallisesti ja upottaa ne muistiinpanosi kanssa tallentamaasi PDF-tiedostoon. Se ei pidä erillistä pysyvää kopiota kuvista. PDF-tiedoston vastaanottajat voivat nähdä kuvat ja muistiinpanot.</p>
     <p>Raportit, tallenteet ja huoltokirja eivät sisälly Androidin automaattiseen varmuuskopioon. Laitteen varmuuskopio voi sisältää asetuksia. Poista sisäiset tiedot tyhjentämällä sovelluksen tallennustila. Kun viet teksti-, CSV- tai PDF-tiedoston, valittu tallennuspalvelu tai vastaanottaja voi avata sen. Poista viedyt kopiot erikseen.</p>
+    <h3 id="automatic-backup">Automaattiset varmuuskopiot</h3>
+    <p>Voit ajastaa salatut varmuuskopiot valitsemaasi kansioon. Jos kansio on pilvessä, palveluntarjoaja voi tallentaa salatut tiedostot. Sovellus suojaa varmuuskopioiden salasanan paikallisesti Android Keystorella. Voit poistaa ajastuksen käytöstä sovelluksessa. Poista ulkoiset varmuuskopiot erikseen, myös pilvessä olevat kopiot.</p>
 
 
     <p id="crash-log">Sovellus tallentaa viimeisimmän kaatumislokin laitteelle Androidin automaattisen varmuuskopioinnin ulkopuolelle. Yhteyden tarkistuksessa voit poistaa lokin tai liittää sen kopioitavaan tukiraporttiin. Sovellus ei lähetä lokia automaattisesti.</p>

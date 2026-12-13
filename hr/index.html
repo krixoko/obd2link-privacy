@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Pravila privatnosti</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Pravila privatnosti">
     <a href="#controller">Voditelj obrade</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Podaci u aplikaciji</h2>
-    <p>OBD2Link obrađuje podatke o vozilu koje daje adapter, kao što su VIN, kodovi grešaka, mjerenja i vrijeme. Izvješća, odabrane snimke, podatke o vozilu i održavanju te postavke pohranjuje lokalno. Pravna osnova je članak 6. stavak 1. točka b) GDPR-a. Aplikacija ne traži račun i nema oglasne ili analitičke SDK-ove. Aplikacija ne šalje automatski te podatke razvojnom programeru.</p>
+    <p>OBD2Link obrađuje podatke o vozilu koje daje adapter, kao što su VIN, kodovi grešaka, mjerenja i vrijeme. Izvješća, odabrane snimke, podatke o vozilu i održavanju te postavke pohranjuje lokalno. Pravna osnova je članak 6. stavak 1. točka b) GDPR-a. Aplikacija ne traži račun i nema oglasne SDK-ove. Aplikacija ne šalje automatski te podatke razvojnom programeru.</p>
+    <h3 id="translation">Neobvezan prijevod opisa kodova grešaka</h3>
+    <p>Nakon preuzimanja jezičnog paketa Google ML Kit Translate na uređaju prevodi samo opise, moguće uzroke i simptome iz javnog kataloga. Aplikacija usluzi prevođenja ne šalje podatke o vozilu, identifikacijske brojeve vozila (VIN) ni tekstove koje unesete.</p>
+    <p>Google putem HTTPS-a prima informacije o uređaju i aplikaciji, identifikatore instalacije, tehničke podatke o upotrebi, izvedbi i dijagnostici te izvorni i ciljni jezik. Koristi ih za pružanje i konfiguraciju usluge, dijagnostiku pogrešaka i analizu upotrebe. ML Kit za konfiguraciju i dijagnostiku koristi Firebase Installations i Firebase Remote Config.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Za pregled rabljenog automobila možete odabrati do četiri slike pomoću Android alata za odabir fotografija. Aplikacija ih obrađuje lokalno i ugrađuje ih s vašim bilješkama u PDF koji spremate. Ne čuva zasebne trajne kopije slika. Primatelji PDF-a mogu vidjeti slike i bilješke.</p>
     <h2 id="storage">Čuvanje i izvoz</h2>
+    <p>Za pregled rabljenog automobila možete odabrati do četiri slike pomoću Android alata za odabir fotografija. Aplikacija ih obrađuje lokalno i ugrađuje ih s vašim bilješkama u PDF koji spremate. Ne čuva zasebne trajne kopije slika. Primatelji PDF-a mogu vidjeti slike i bilješke.</p>
     <p>Izvješća, snimke i servisna knjiga izuzeti su iz automatske sigurnosne kopije Androida. Kopija uređaja može uključivati postavke. Interne podatke uklonite brisanjem pohrane aplikacije. Pri izvozu teksta, CSV-a ili PDF-a odabrani pružatelj pohrane ili primatelj može pristupiti datoteci. Izvezene kopije brišu se zasebno.</p>
+    <h3 id="automatic-backup">Automatske sigurnosne kopije</h3>
+    <p>Možete zakazati izradu šifriranih sigurnosnih kopija u odabranoj mapi. Ako je mapa u oblaku, pružatelj može pohraniti šifrirane datoteke. Aplikacija lokalno štiti lozinku pomoću sustava Android Keystore. Raspored možete isključiti u aplikaciji. Vanjske kopije, uključujući one u oblaku, izbrišite zasebno.</p>
 
 
     <p id="crash-log">Aplikacija čuva posljednji zapis o rušenju na uređaju izvan automatske sigurnosne kopije Androida. Možeš ga izbrisati u provjeri veze ili ga priložiti pri kopiranju izvješća za podršku. Aplikacija zapis ne šalje automatski.</p>

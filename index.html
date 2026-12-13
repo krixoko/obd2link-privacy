@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Datenschutzerklärung</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Datenschutzerklärung">
     <a href="#controller">Verantwortlicher</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Daten in der App</h2>
-    <p>OBD2Link verarbeitet Fahrzeugdaten, die dein Adapter liefert. Dazu können die Fahrzeug-Identifizierungsnummer (FIN), Fehlercodes, Messwerte und Zeitpunkte gehören. Die App speichert Diagnoseberichte, gewählte Messaufzeichnungen, Fahrzeug- und Wartungseinträge sowie Einstellungen lokal. Für diese App-Funktionen gilt Art. 6 Abs. 1 Buchst. b DSGVO. Die App benötigt kein Konto und enthält keine Werbe- oder Analyse-SDKs. Die App lädt diese Daten nicht automatisch zum Entwickler hoch.</p>
+    <p>OBD2Link verarbeitet Fahrzeugdaten, die dein Adapter liefert. Dazu können die Fahrzeug-Identifizierungsnummer (FIN), Fehlercodes, Messwerte und Zeitpunkte gehören. Die App speichert Diagnoseberichte, gewählte Messaufzeichnungen, Fahrzeug- und Wartungseinträge sowie Einstellungen lokal. Für diese App-Funktionen gilt Art. 6 Abs. 1 Buchst. b DSGVO. Die App benötigt kein Konto und enthält keine Werbe-SDKs. Die App lädt diese Daten nicht automatisch zum Entwickler hoch.</p>
+    <h3 id="translation">Optionale Übersetzung von Fehlercode-Details</h3>
+    <p>Nach dem Herunterladen eines Sprachpakets übersetzt Google ML Kit Translate auf deinem Gerät ausschließlich öffentliche Katalogtexte zu Fehlercodes, möglichen Ursachen und Symptomen. Die App sendet keine Fahrzeugdaten, Fahrzeug-Identifizierungsnummern (FIN) oder von dir eingegebenen Texte an den Übersetzungsdienst.</p>
+    <p>Google erhält über HTTPS Geräte- und App-Informationen, Installationskennungen, technische Nutzungs-, Leistungs- und Diagnosedaten sowie die Ausgangs- und Zielsprache. Google nutzt diese Daten zur Bereitstellung und Konfiguration des Dienstes, zur Fehlerdiagnose und zur Nutzungsanalyse. ML Kit verwendet Firebase Installations und Firebase Remote Config für Konfiguration und Diagnose.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Datenerhebung durch Google ML Kit</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Für das Kaufprotokoll kannst du über die Android-Fotoauswahl bis zu vier Bilder auswählen. Die App verarbeitet sie lokal und bettet sie mit deinen Notizen in die von dir gespeicherte PDF-Datei ein. Sie speichert keine eigene dauerhafte Kopie der Bilder. Wer die PDF erhält, kann die Bilder und Notizen sehen.</p>
     <h2 id="storage">Aufbewahrung und Export</h2>
+    <p>Für das Kaufprotokoll kannst du über die Android-Fotoauswahl bis zu vier Bilder auswählen. Die App verarbeitet sie lokal und bettet sie mit deinen Notizen in die von dir gespeicherte PDF-Datei ein. Sie speichert keine eigene dauerhafte Kopie der Bilder. Wer die PDF erhält, kann die Bilder und Notizen sehen.</p>
     <p>Berichte, Aufzeichnungen und das Wartungsbuch liegen im App-Speicher außerhalb der Android-Autosicherung. Einstellungen können in die Gerätesicherung eingehen. Du kannst die internen Daten löschen, indem du den App-Speicher leerst. Beim Export als Text, CSV oder PDF erhält der von dir gewählte Speicheranbieter oder Empfänger Zugriff auf die Datei. Lösche Exporte separat.</p>
+    <h3 id="automatic-backup">Automatische Sicherungen</h3>
+    <p>Du kannst verschlüsselte Sicherungen in einem Ordner deiner Wahl planen. Bei einem Cloud-Ordner kann der Anbieter die verschlüsselten Dateien speichern. Die App schützt das Sicherungspasswort lokal mit dem Android Keystore. Du kannst den Zeitplan in der App abschalten. Lösche externe Sicherungsdateien und Kopien in der Cloud separat.</p>
 
 
     <p id="crash-log">Die App speichert das letzte Absturzprotokoll lokal und außerhalb der Android-Autosicherung. Unter „Adapter → Verbindungsprüfung“ kannst du es löschen oder beim Kopieren des Supportberichts anhängen. Die App sendet das Protokoll nicht automatisch.</p>

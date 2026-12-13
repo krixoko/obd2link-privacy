@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Privacy policy</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Privacy policy">
     <a href="#controller">Data controller</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Data in the app</h2>
-    <p>OBD2Link processes vehicle data supplied by your adapter, which can include the vehicle identification number (VIN), trouble codes, readings and timestamps. The app stores diagnostic reports, selected recordings, vehicle and maintenance entries and settings locally. The legal basis for these features is Article 6(1)(b) GDPR. The app requires no account and contains no advertising or analytics SDKs. The app does not automatically upload this data to the developer.</p>
+    <p>OBD2Link processes vehicle data supplied by your adapter, which can include the vehicle identification number (VIN), trouble codes, readings and timestamps. The app stores diagnostic reports, selected recordings, vehicle and maintenance entries and settings locally. The legal basis for these features is Article 6(1)(b) GDPR. The app requires no account and contains no advertising SDKs. The app does not automatically upload this data to the developer.</p>
+    <h3 id="translation">Optional translation of trouble code details</h3>
+    <p>After you download a language pack, Google ML Kit Translate translates only public catalog descriptions, possible causes and symptoms on your device. The app does not send vehicle data, vehicle identification numbers (VINs) or text you enter to the translation service.</p>
+    <p>Google receives device and app information, installation identifiers, technical usage, performance and diagnostic data, and the source and target languages via HTTPS. Google uses this information to provide and configure the service, diagnose errors and analyze usage. ML Kit uses Firebase Installations and Firebase Remote Config for configuration and diagnostics.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Data collected by Google ML Kit</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>For a used car inspection you may select up to four images using the Android photo picker. The app processes them locally and embeds them with your notes in the PDF you save. It keeps no separate permanent copy of the images. Recipients of the PDF can see the images and notes.</p>
     <h2 id="storage">Retention and export</h2>
+    <p>For a used car inspection you may select up to four images using the Android photo picker. The app processes them locally and embeds them with your notes in the PDF you save. It keeps no separate permanent copy of the images. Recipients of the PDF can see the images and notes.</p>
     <p>Reports, recordings and maintenance records are stored outside Android Auto Backup. Settings may be included in device backups. You can remove internal data by clearing the app’s storage. When you export text, CSV or PDF, your selected storage provider or recipient can access the file. Delete exported copies separately.</p>
+    <h3 id="automatic-backup">Automatic backups</h3>
+    <p>You can schedule encrypted backups in a folder you choose. If you choose a cloud folder, the provider may store the encrypted files. The app protects the backup password locally using Android Keystore. You can turn off the schedule in the app. Delete external backup files separately, including any cloud copies.</p>
 
 
     <p id="crash-log">The app stores the last crash log on your device outside Android Auto Backup. Under “Adapter → Connection check”, you can delete it or attach it when copying the support report. The app does not send the log automatically.</p>

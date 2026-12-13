@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>隐私政策</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="隐私政策">
     <a href="#controller">数据控制者</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">应用中的数据</h2>
-    <p>OBD2Link 处理来自适配器的车辆数据，例如车辆识别代号（VIN）、故障码、测量值和时间戳。诊断报告、所选记录、车辆和保养条目以及设置保存在本机。这些功能的法律依据是 GDPR 第 6 条第 1 款 (b) 项。应用无需账号，不含广告或分析 SDK。 应用不会自动将这些数据上传给开发者。</p>
+    <p>OBD2Link 处理来自适配器的车辆数据，例如车辆识别代号（VIN）、故障码、测量值和时间戳。诊断报告、所选记录、车辆和保养条目以及设置保存在本机。这些功能的法律依据是 GDPR 第 6 条第 1 款 (b) 项。应用无需账号，不含广告 SDK。 应用不会自动将这些数据上传给开发者。</p>
+    <h3 id="translation">故障码详情翻译（可选）</h3>
+    <p>下载语言包后，Google ML Kit Translate 仅在设备上翻译公开目录中的故障描述、可能的原因和症状。应用不会将车辆数据、车辆识别代号（VIN）或你输入的文字发送给翻译服务。</p>
+    <p>Google 通过 HTTPS 接收设备和应用信息、安装标识符、有关使用情况、性能和诊断的技术数据，以及源语言和目标语言。这些信息用于提供和配置服务、诊断错误和分析使用情况。ML Kit 使用 Firebase Installations 和 Firebase Remote Config 进行配置和诊断。</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>对于二手车检查，您可以使用 Android 照片选择器选择最多四张图像。该应用程序在本地处理它们，并将它们与您的注释一起嵌入到您保存的 PDF 中。它不保留图像的单独永久副本。 PDF 的收件人可以查看图像和注释。</p>
     <h2 id="storage">保存与导出</h2>
+    <p>对于二手车检查，您可以使用 Android 照片选择器选择最多四张图像。该应用程序在本地处理它们，并将它们与您的注释一起嵌入到您保存的 PDF 中。它不保留图像的单独永久副本。 PDF 的收件人可以查看图像和注释。</p>
     <p>报告、记录和保养日志不纳入 Android 自动备份。设置可能纳入设备备份。清除应用存储可删除内部数据。导出文本、CSV 或 PDF 时，你选择的存储服务或接收方可以访问文件。请单独删除导出的副本。</p>
+    <h3 id="automatic-backup">自动备份</h3>
+    <p>你可以设置定期将加密备份保存到所选文件夹。如果选择云端文件夹，服务提供商可能会存储加密文件。应用通过 Android Keystore 在本机保护备份密码。你可以在应用中停用备份计划。外部备份（包括云端副本）需要单独删除。</p>
 
 
     <p id="crash-log">应用将最近一次崩溃日志保存在设备本地，不纳入 Android 自动备份。你可以在连接检查中删除日志，或在复制支持报告时附上日志。应用不会自动发送日志。</p>

@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Gizlilik politikası</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Gizlilik politikası">
     <a href="#controller">Veri sorumlusu</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Uygulamadaki veriler</h2>
-    <p>OBD2Link adaptörün sağladığı araç verilerini işler. Bunlar VIN, arıza kodları, ölçümler ve zaman bilgileri olabilir. Uygulama raporları, seçilen kayıtları, araç ve bakım kayıtlarını ve ayarları cihazda saklar. Bu işlevlerin hukuki dayanağı GDPR madde 6(1)(b)’dir. Hesap gerekmez ve uygulamada reklam veya analiz SDK’sı bulunmaz. Uygulama bu verileri geliştiriciye otomatik olarak göndermez.</p>
+    <p>OBD2Link adaptörün sağladığı araç verilerini işler. Bunlar VIN, arıza kodları, ölçümler ve zaman bilgileri olabilir. Uygulama raporları, seçilen kayıtları, araç ve bakım kayıtlarını ve ayarları cihazda saklar. Bu işlevlerin hukuki dayanağı GDPR madde 6(1)(b)’dir. Hesap gerekmez ve uygulamada reklam SDK’sı bulunmaz. Uygulama bu verileri geliştiriciye otomatik olarak göndermez.</p>
+    <h3 id="translation">Arıza kodu açıklamalarının isteğe bağlı çevirisi</h3>
+    <p>Dil paketi indirildikten sonra Google ML Kit Translate, cihazınızda yalnızca herkese açık katalogdaki açıklamaları, olası nedenleri ve belirtileri çevirir. Uygulama çeviri hizmetine araç verilerini, araç kimlik numaralarını (VIN) veya girdiğiniz metinleri göndermez.</p>
+    <p>Google, HTTPS üzerinden cihaz ve uygulama bilgilerini, kurulum tanımlayıcılarını, teknik kullanım, performans ve teşhis verilerini ve kaynak ve hedef dilleri alır. Bunları hizmeti sunmak ve yapılandırmak, hataları teşhis etmek ve kullanımı analiz etmek için kullanır. ML Kit, yapılandırma ve teşhis için Firebase Installations ve Firebase Remote Config kullanır.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Kullanılmış bir araba muayenesi için Android fotoğraf seçiciyi kullanarak en fazla dört resim seçebilirsiniz. Uygulama bunları yerel olarak işler ve kaydettiğiniz PDF&#x27;deki notlarınızla birlikte ekler. Görüntülerin ayrı bir kalıcı kopyasını saklamaz. PDF alıcıları resimleri ve notları görebilir.</p>
     <h2 id="storage">Saklama ve dışa aktarma</h2>
+    <p>Kullanılmış bir araba muayenesi için Android fotoğraf seçiciyi kullanarak en fazla dört resim seçebilirsiniz. Uygulama bunları yerel olarak işler ve kaydettiğiniz PDF&#x27;deki notlarınızla birlikte ekler. Görüntülerin ayrı bir kalıcı kopyasını saklamaz. PDF alıcıları resimleri ve notları görebilir.</p>
     <p>Raporlar, kayıtlar ve bakım defteri Android otomatik yedeklemesinin dışındadır. Ayarlar cihaz yedeğine dahil olabilir. Dahili verileri kaldırmak için uygulama depolamasını temizle. Metin, CSV veya PDF dışa aktarımında seçtiğin depolama sağlayıcısı ya da alıcı dosyaya erişebilir. Dışa aktarılan kopyaları ayrıca sil.</p>
+    <h3 id="automatic-backup">Otomatik yedekleme</h3>
+    <p>Seçtiğiniz bir klasöre şifreli yedekleme yapılmasını planlayabilirsiniz. Bir bulut klasörü seçerseniz hizmet sağlayıcı şifreli dosyaları saklayabilir. Uygulama yedekleme parolasını Android Keystore ile cihazda korur. Planı uygulamadan devre dışı bırakabilirsiniz. Bulut kopyaları dahil harici yedekleri ayrıca silin.</p>
 
 
     <p id="crash-log">Uygulama son çökme günlüğünü cihazda, Android’in otomatik yedeklemesinin dışında saklar. Bağlantı kontrolü bölümünde günlüğü silebilir veya destek raporunu kopyalarken ekleyebilirsin. Uygulama günlüğü otomatik olarak göndermez.</p>

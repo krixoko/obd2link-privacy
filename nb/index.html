@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Personvernerklæring</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Personvernerklæring">
     <a href="#controller">Behandlingsansvarlig</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Data i appen</h2>
-    <p>OBD2Link behandler kjøretøydata fra adapteren, for eksempel VIN, feilkoder, målinger og tidspunkt. Rapporter, valgte opptak, opplysninger om kjøretøy og vedlikehold samt innstillinger lagres lokalt. Grunnlaget er GDPR artikkel 6 nr. 1 bokstav b. Appen krever ingen konto og inneholder ingen SDK-er for annonser eller analyse. Appen sender ikke automatisk disse dataene til utvikleren.</p>
+    <p>OBD2Link behandler kjøretøydata fra adapteren, for eksempel VIN, feilkoder, målinger og tidspunkt. Rapporter, valgte opptak, opplysninger om kjøretøy og vedlikehold samt innstillinger lagres lokalt. Grunnlaget er GDPR artikkel 6 nr. 1 bokstav b. Appen krever ingen konto og inneholder ingen SDK-er for annonser. Appen sender ikke automatisk disse dataene til utvikleren.</p>
+    <h3 id="translation">Valgfri oversettelse av feilkoder</h3>
+    <p>Når du har lastet ned språkpakken, oversetter Google ML Kit Translate bare beskrivelser, mulige årsaker og symptomer fra den offentlige katalogen på enheten din. Appen sender verken kjøretøydata, understellsnumre (VIN) eller tekst du skriver, til oversettelsestjenesten.</p>
+    <p>Google mottar informasjon om enheten og appen, installasjons-ID-er, tekniske bruks-, ytelses- og diagnosedata samt kilde- og målspråk via HTTPS. Google bruker opplysningene til å levere og konfigurere tjenesten, finne feil og analysere bruken. ML Kit bruker Firebase Installations og Firebase Remote Config til konfigurasjon og diagnostikk.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>For en bruktbilinspeksjon kan du velge opptil fire bilder ved hjelp av Android-fotovelgeren. Appen behandler dem lokalt og bygger dem inn med notatene dine i PDF-en du lagrer. Den beholder ingen separat permanent kopi av bildene. Mottakere av PDF-en kan se bildene og notatene.</p>
     <h2 id="storage">Lagring og eksport</h2>
+    <p>For en bruktbilinspeksjon kan du velge opptil fire bilder ved hjelp av Android-fotovelgeren. Appen behandler dem lokalt og bygger dem inn med notatene dine i PDF-en du lagrer. Den beholder ingen separat permanent kopi av bildene. Mottakere av PDF-en kan se bildene og notatene.</p>
     <p>Rapporter, opptak og servicebok ligger utenfor automatisk Android-sikkerhetskopi. Innstillinger kan inngå i sikkerhetskopien av enheten. Tøm appens lagring for å slette interne data. Ved eksport som tekst, CSV eller PDF kan valgt lagringstjeneste eller mottaker åpne filen. Slett eksporterte kopier separat.</p>
+    <h3 id="automatic-backup">Automatiske sikkerhetskopier</h3>
+    <p>Du kan planlegge krypterte sikkerhetskopier i en valgfri mappe. Hvis mappen ligger i skyen, kan leverandøren lagre de krypterte filene. Appen beskytter passordet lokalt med Android Keystore. Du kan slå av tidsplanen i appen. Slett eksterne sikkerhetskopier separat, også kopier i skyen.</p>
 
 
     <p id="crash-log">Appen lagrer den siste krasjloggen på enheten, utenfor Androids automatiske sikkerhetskopi. I tilkoblingskontrollen kan du slette den eller legge den ved når du kopierer støtterapporten. Appen sender ikke loggen automatisk.</p>

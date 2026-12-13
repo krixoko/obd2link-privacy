@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Privacyverklaring</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Privacyverklaring">
     <a href="#controller">Verwerkingsverantwoordelijke</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Gegevens in de app</h2>
-    <p>OBD2Link verwerkt voertuiggegevens van de adapter, zoals het VIN, foutcodes, metingen en tijdstippen. Rapporten, gekozen opnamen, voertuig- en onderhoudsgegevens en instellingen worden lokaal opgeslagen. De rechtsgrond is art. 6 lid 1 onder b AVG. De app vereist geen account en bevat geen advertentie- of analyse-SDK’s. De app uploadt deze gegevens niet automatisch naar de ontwikkelaar.</p>
+    <p>OBD2Link verwerkt voertuiggegevens van de adapter, zoals het VIN, foutcodes, metingen en tijdstippen. Rapporten, gekozen opnamen, voertuig- en onderhoudsgegevens en instellingen worden lokaal opgeslagen. De rechtsgrond is art. 6 lid 1 onder b AVG. De app vereist geen account en bevat geen advertentie-SDK’s. De app uploadt deze gegevens niet automatisch naar de ontwikkelaar.</p>
+    <h3 id="translation">Optionele vertaling van foutcodes</h3>
+    <p>Na het downloaden van het taalpakket vertaalt Google ML Kit Translate op je apparaat alleen de beschrijvingen, mogelijke oorzaken en symptomen uit de openbare catalogus. De app stuurt geen voertuiggegevens, voertuigidentificatienummers (VIN) of zelf ingevoerde teksten naar de vertaaldienst.</p>
+    <p>Google ontvangt via HTTPS informatie over het apparaat en de app, installatie-ID’s, technische gegevens over gebruik, prestaties en diagnostiek en de bron- en doeltaal. Google gebruikt deze gegevens om de dienst te leveren en te configureren, fouten op te sporen en het gebruik te analyseren. ML Kit gebruikt Firebase Installations en Firebase Remote Config voor configuratie en diagnostiek.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Voor een gebruikte auto-inspectie kunt u maximaal vier afbeeldingen selecteren met de Android-fotokiezer. De app verwerkt ze lokaal en sluit ze samen met uw aantekeningen in de PDF die u opslaat. Er wordt geen aparte permanente kopie van de afbeeldingen bewaard. Ontvangers van de PDF kunnen de afbeeldingen en notities zien.</p>
     <h2 id="storage">Bewaren en exporteren</h2>
+    <p>Voor een gebruikte auto-inspectie kunt u maximaal vier afbeeldingen selecteren met de Android-fotokiezer. De app verwerkt ze lokaal en sluit ze samen met uw aantekeningen in de PDF die u opslaat. Er wordt geen aparte permanente kopie van de afbeeldingen bewaard. Ontvangers van de PDF kunnen de afbeeldingen en notities zien.</p>
     <p>Rapporten, opnamen en het onderhoudsboek vallen buiten Android Auto Backup. Instellingen kunnen worden opgenomen in een apparaatback-up. Wis de app-opslag om interne gegevens te verwijderen. Bij uitvoer als tekst, CSV of PDF krijgt de gekozen opslagdienst of ontvanger toegang tot het bestand. Wis uitgevoerde kopieën afzonderlijk.</p>
+    <h3 id="automatic-backup">Automatische back-ups</h3>
+    <p>Je kunt versleutelde back-ups plannen in een map naar keuze. Bij een cloudmap kan de aanbieder de versleutelde bestanden opslaan. De app beveiligt het wachtwoord voor back-ups lokaal met Android Keystore. Je kunt het schema uitschakelen in de app. Verwijder externe back-ups apart, inclusief kopieën in de cloud.</p>
 
 
     <p id="crash-log">De app bewaart het laatste crashlogboek op het apparaat, buiten de automatische back-up van Android. Bij de verbindingscontrole kun je het verwijderen of toevoegen wanneer je het ondersteuningsrapport kopieert. De app verstuurt het logboek niet automatisch.</p>

@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Política de privacidade</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Política de privacidade">
     <a href="#controller">Responsável pelo tratamento</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Dados na aplicação</h2>
-    <p>O OBD2Link trata dados do veículo fornecidos pelo adaptador, como o VIN, códigos de avaria, leituras e horas. A aplicação guarda localmente relatórios, gravações escolhidas, registos de veículos e manutenção e definições. A base jurídica é o art. 6.º, n.º 1, alínea b) do RGPD. A aplicação dispensa conta e não inclui SDKs de publicidade ou análise. A aplicação não envia automaticamente estes dados ao programador.</p>
+    <p>O OBD2Link trata dados do veículo fornecidos pelo adaptador, como o VIN, códigos de avaria, leituras e horas. A aplicação guarda localmente relatórios, gravações escolhidas, registos de veículos e manutenção e definições. A base jurídica é o art. 6.º, n.º 1, alínea b) do RGPD. A aplicação dispensa conta e não inclui SDKs de publicidade. A aplicação não envia automaticamente estes dados ao programador.</p>
+    <h3 id="translation">Tradução opcional dos códigos de avaria</h3>
+    <p>Após a transferência do pacote de idioma, o Google ML Kit Translate traduz no dispositivo apenas descrições, causas possíveis e sintomas do catálogo público. A aplicação não envia ao serviço de tradução dados do veículo, números de identificação (VIN) nem textos introduzidos pelo utilizador.</p>
+    <p>A Google recebe por HTTPS informações sobre o dispositivo e a aplicação, identificadores de instalação, dados técnicos de utilização, desempenho e diagnóstico e os idiomas de origem e destino. Utiliza os dados para fornecer e configurar o serviço, diagnosticar erros e analisar a utilização. O ML Kit utiliza o Firebase Installations e o Firebase Remote Config para configuração e diagnóstico.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Para uma inspeção de carro usado você pode selecionar até quatro imagens usando o seletor de fotos do Android. O aplicativo os processa localmente e os incorpora às suas anotações no PDF que você salva. Não mantém nenhuma cópia permanente separada das imagens. Os destinatários do PDF podem ver as imagens e notas.</p>
     <h2 id="storage">Conservação e exportação</h2>
+    <p>Para uma inspeção de carro usado você pode selecionar até quatro imagens usando o seletor de fotos do Android. O aplicativo os processa localmente e os incorpora às suas anotações no PDF que você salva. Não mantém nenhuma cópia permanente separada das imagens. Os destinatários do PDF podem ver as imagens e notas.</p>
     <p>Relatórios, gravações e registos de manutenção ficam fora da cópia automática do Android. As definições podem fazer parte da cópia do dispositivo. Pode apagar os dados internos ao limpar o armazenamento da aplicação. Ao exportar texto, CSV ou PDF, o fornecedor de armazenamento ou destinatário escolhido pode aceder ao ficheiro. Apague as cópias exportadas separadamente.</p>
+    <h3 id="automatic-backup">Cópias de segurança automáticas</h3>
+    <p>Pode agendar cópias de segurança cifradas numa pasta à sua escolha. Se for uma pasta na nuvem, o fornecedor pode guardar os ficheiros cifrados. A aplicação protege a palavra-passe localmente com o Android Keystore. Pode desativar o agendamento na aplicação. Elimine separadamente as cópias externas, incluindo as da nuvem.</p>
 
 
     <p id="crash-log">A aplicação guarda no dispositivo o último registo de falha, fora da cópia de segurança automática do Android. Na verificação da ligação, podes apagá-lo ou anexá-lo ao copiar o relatório de suporte. A aplicação não envia o registo automaticamente.</p>

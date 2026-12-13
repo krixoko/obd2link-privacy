@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Política de privacidad</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Política de privacidad">
     <a href="#controller">Responsable del tratamiento</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Datos en la aplicación</h2>
-    <p>OBD2Link trata los datos del vehículo que proporciona tu adaptador, como el VIN, los códigos de avería, las lecturas y sus marcas de tiempo. Guarda localmente informes, grabaciones elegidas, fichas del vehículo y del mantenimiento y ajustes. La base jurídica de estas funciones es el artículo 6.1.b del RGPD. La aplicación no requiere cuenta ni contiene SDK de publicidad o análisis. La aplicación no envía automáticamente estos datos al desarrollador.</p>
+    <p>OBD2Link trata los datos del vehículo que proporciona tu adaptador, como el VIN, los códigos de avería, las lecturas y sus marcas de tiempo. Guarda localmente informes, grabaciones elegidas, fichas del vehículo y del mantenimiento y ajustes. La base jurídica de estas funciones es el artículo 6.1.b del RGPD. La aplicación no requiere cuenta ni contiene SDK de publicidad. La aplicación no envía automáticamente estos datos al desarrollador.</p>
+    <h3 id="translation">Traducción opcional de los códigos de avería</h3>
+    <p>Tras descargar el paquete de idioma, Google ML Kit Translate traduce en tu dispositivo únicamente las descripciones, posibles causas y síntomas del catálogo público. La aplicación no envía al servicio de traducción datos del vehículo, su número de identificación (VIN) ni textos que introduzcas.</p>
+    <p>Google recibe por HTTPS información sobre el dispositivo y la aplicación, identificadores de instalación, datos técnicos de uso, rendimiento y diagnóstico, y los idiomas de origen y destino. Google utiliza estos datos para prestar y configurar el servicio, diagnosticar errores y analizar el uso. ML Kit utiliza Firebase Installations y Firebase Remote Config para la configuración y el diagnóstico.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Para la inspección de un automóvil usado, puede seleccionar hasta cuatro imágenes usando el selector de fotos de Android. La aplicación los procesa localmente y los incrusta con tus notas en el PDF que guardas. No guarda ninguna copia permanente separada de las imágenes. Los destinatarios del PDF pueden ver las imágenes y notas.</p>
     <h2 id="storage">Conservación y exportación</h2>
+    <p>Para la inspección de un automóvil usado, puede seleccionar hasta cuatro imágenes usando el selector de fotos de Android. La aplicación los procesa localmente y los incrusta con tus notas en el PDF que guardas. No guarda ninguna copia permanente separada de las imágenes. Los destinatarios del PDF pueden ver las imágenes y notas.</p>
     <p>Los informes, las grabaciones y el historial de mantenimiento quedan fuera de la copia automática de Android. Los ajustes pueden incluirse en la copia del dispositivo. Puedes borrar los datos internos desde el almacenamiento de la aplicación. Al exportar texto, CSV o PDF, el proveedor de almacenamiento o destinatario que elijas podrá acceder al archivo. Elimina las copias exportadas por separado.</p>
+    <h3 id="automatic-backup">Copias de seguridad automáticas</h3>
+    <p>Puedes programar copias cifradas en la carpeta que elijas. Si está en la nube, el proveedor puede almacenar los archivos cifrados. La aplicación protege la contraseña de las copias localmente mediante Android Keystore. Puedes desactivar la programación en la aplicación. Elimina las copias externas por separado, incluidas las de la nube.</p>
 
 
     <p id="crash-log">La aplicación guarda en el dispositivo el último registro de fallos, fuera de la copia de seguridad automática de Android. En la comprobación de conexión puedes borrarlo o adjuntarlo al copiar el informe de soporte. La aplicación no lo envía automáticamente.</p>

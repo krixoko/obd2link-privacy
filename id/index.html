@@ -86,7 +86,7 @@
 <main class="wrap">
   <div class="heading">
     <h1>Kebijakan privasi</h1>
-    <p><time datetime="2026-11-28">2026-11-28 · Android</time></p>
+    <p><time datetime="2026-12-13">2026-12-13 · Android</time></p>
   </div>
   <nav aria-label="Kebijakan privasi">
     <a href="#controller">Pengendali data</a>
@@ -111,7 +111,11 @@
   </section>
   <section aria-labelledby="app">
     <h2 id="app">Data di aplikasi</h2>
-    <p>OBD2Link memproses data kendaraan dari adaptor, seperti nomor identifikasi kendaraan (VIN), kode gangguan, pengukuran, dan waktu. Laporan, rekaman pilihan, catatan kendaraan dan perawatan, serta pengaturan disimpan lokal. Dasar hukumnya adalah Pasal 6(1)(b) GDPR. Aplikasi tidak memerlukan akun dan tidak memakai SDK iklan atau analitik. Aplikasi tidak otomatis mengirim data ini kepada pengembang.</p>
+    <p>OBD2Link memproses data kendaraan dari adaptor, seperti nomor identifikasi kendaraan (VIN), kode gangguan, pengukuran, dan waktu. Laporan, rekaman pilihan, catatan kendaraan dan perawatan, serta pengaturan disimpan lokal. Dasar hukumnya adalah Pasal 6(1)(b) GDPR. Aplikasi tidak memerlukan akun dan tidak memakai SDK iklan. Aplikasi tidak otomatis mengirim data ini kepada pengembang.</p>
+    <h3 id="translation">Terjemahan opsional untuk detail kode gangguan</h3>
+    <p>Setelah paket bahasa diunduh, Google ML Kit Translate hanya menerjemahkan deskripsi, kemungkinan penyebab, dan gejala dari katalog publik di perangkat Anda. Aplikasi tidak mengirimkan data kendaraan, nomor identifikasi kendaraan (VIN), atau teks yang Anda masukkan ke layanan terjemahan.</p>
+    <p>Google menerima informasi perangkat dan aplikasi, ID penginstalan, data teknis penggunaan, performa dan diagnostik, serta bahasa sumber dan sasaran melalui HTTPS. Google menggunakannya untuk menyediakan dan mengonfigurasi layanan, mendiagnosis kesalahan, serta menganalisis penggunaan. ML Kit menggunakan Firebase Installations dan Firebase Remote Config untuk konfigurasi dan diagnostik.</p>
+    <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
 
 
   </section>
@@ -123,9 +127,11 @@
 
   </section>
   <section aria-labelledby="storage">
-    <p>Untuk pemeriksaan mobil bekas Anda dapat memilih hingga empat gambar menggunakan pemilih foto Android. Aplikasi ini memprosesnya secara lokal dan menyematkannya dengan catatan Anda di PDF yang Anda simpan. Itu tidak menyimpan salinan permanen gambar yang terpisah. Penerima PDF dapat melihat gambar dan catatan.</p>
     <h2 id="storage">Penyimpanan dan ekspor</h2>
+    <p>Untuk pemeriksaan mobil bekas Anda dapat memilih hingga empat gambar menggunakan pemilih foto Android. Aplikasi ini memprosesnya secara lokal dan menyematkannya dengan catatan Anda di PDF yang Anda simpan. Itu tidak menyimpan salinan permanen gambar yang terpisah. Penerima PDF dapat melihat gambar dan catatan.</p>
     <p>Laporan, rekaman, dan buku perawatan tidak termasuk dalam pencadangan otomatis Android. Pengaturan dapat masuk ke cadangan perangkat. Untuk menghapus data internal, kosongkan penyimpanan aplikasi. Saat mengekspor teks, CSV, atau PDF, penyedia penyimpanan atau penerima pilihan Anda dapat mengakses file. Hapus salinan ekspor secara terpisah.</p>
+    <h3 id="automatic-backup">Pencadangan otomatis</h3>
+    <p>Anda dapat menjadwalkan pencadangan terenkripsi ke folder pilihan Anda. Jika folder berada di cloud, penyedia dapat menyimpan file terenkripsi. Aplikasi melindungi kata sandi cadangan di perangkat dengan Android Keystore. Anda dapat menonaktifkan jadwal di aplikasi. Hapus cadangan eksternal secara terpisah, termasuk salinan di cloud.</p>
 
 
     <p id="crash-log">Aplikasi menyimpan log kerusakan terakhir di perangkat, di luar pencadangan otomatis Android. Pada pemeriksaan koneksi, kamu bisa menghapusnya atau melampirkannya saat menyalin laporan dukungan. Aplikasi tidak mengirim log secara otomatis.</p>
