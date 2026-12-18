@@ -108,15 +108,22 @@
 <p>Nakon preuzimanja jezičkog paketa Google ML Kit Translate na uređaju prevodi samo opise, moguće uzroke i simptome iz javnog kataloga. Aplikacija servisu za prevođenje ne šalje podatke o vozilu, identifikacione brojeve vozila (VIN) ni tekst koji unesete.</p>
 <p>Google preko HTTPS-a prima informacije o uređaju i aplikaciji, identifikatore instalacije, tehničke podatke o korišćenju, performansama i dijagnostici, kao i izvorni i ciljni jezik. Koristi ih za pružanje i podešavanje usluge, dijagnostiku grešaka i analizu korišćenja. ML Kit za podešavanje i dijagnostiku koristi Firebase Installations i Firebase Remote Config.</p>
 <p class="resource"><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit · Android</a></p>
+<h3 id="external-links">Linkovi ka spoljnim izvorima</h3>
+<p>Aplikacija ne učitava veb-stranice u pozadini. Link prosleđuje vašem pregledaču samo kada dodirnete jedan od sledećih linkova (član 6(1)(b) GDPR-a). Operater sajta tada dobija uobičajene podatke o vezi, kao što su IP adresa, oznaka pregledača i vreme. Linkovi ne sadrže podatke o vozilu, VIN ni kodove grešaka.</p>
+<ul>
+<li><strong>Izvori slika:</strong> dva linka ka originalnim fotografijama na Wikimedia Commons (<code>commons.wikimedia.org</code>, Wikimedia Foundation, SAD). <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Politika privatnosti Fondacije Wikimedia</a></li>
+<li><strong>Uputstva proizvođača:</strong> kada se profil vozila i kodovi grešaka u izveštaju poklapaju, aplikacija upućuje na objavljeni servisni bilten proizvođača koji hostuje američka agencija za bezbednost saobraćaja NHTSA (<code>static.nhtsa.gov</code>, SAD). Link se nalazi i u izveštaju. <a href="https://www.nhtsa.gov/about-nhtsa/privacy-policy">Politika privatnosti NHTSA</a></li>
+</ul>
+<p>Izvezene GPX datoteke sadrže oznaku formata <code>www.topografix.com</code>. Aplikacija se nikada ne povezuje sa njom.</p>
 </section>
 <section aria-labelledby="adapters">
 <h2 id="adapters">Adapteri i dozvole</h2>
-<p>Апликација се повезује са одабраним адаптером преко Блуетоотх-а, Ви-Фи-ја или УСБ-а. На Андроиду 11 и старијим верзијама, Блуетоотх скенирање може захтевати дозволу за Андроид локацију. У зависности од ваше Андроид верзије, апликација може да захтева приступ уређајима у близини, локалној мрежи, УСБ-у или обавештењима. Управљајте дозволама у Андроид подешавањима.</p>
-<p id="route-recording">The optional GPS route logger requires location permission. It runs only while a drive log is active and the app is visible. It records latitude, longitude, accuracy and timestamps. Тачке руте се чувају локално у евиденцији погона. Можете избрисати евиденцију диск јединице из архиве. ЦСВ извози и датотеке резервних копија могу да садрже тачке руте. Добављач складишта или прималац којег одаберете може да прими те датотеке. The legal basis for providing this feature on request is Article 6(1)(b) of the GDPR.</p>
+<p>Aplikacija se povezuje sa izabranim adapterom preko Bluetooth-a, Wi-Fi-ja ili USB-a. Na Androidu 11 i starijim verzijama Bluetooth skeniranje može zahtevati dozvolu za lokaciju u Androidu. U zavisnosti od verzije Androida, aplikacija može tražiti pristup uređajima u blizini, lokalnoj mreži, USB-u ili obaveštenjima. Dozvolama upravljate u podešavanjima Androida.</p>
+<p id="route-recording">Opciono snimanje rute zahteva dozvolu za lokaciju i radi tokom aktivnog snimanja dok je aplikacija vidljiva. Beleži GPS geografsku širinu i dužinu, tačnost i vremenske oznake. Tačke rute se čuvaju lokalno uz snimak. Snimak možete izbrisati iz arhive. CSV izvozi i datoteke rezervnih kopija mogu sadržati tačke rute. Dobavljač skladišta ili primalac koga izaberete može primiti te datoteke. Pravni osnov za ovu traženu funkciju je član 6(1)(b) GDPR-a.</p>
 </section>
 <section aria-labelledby="storage">
 <h2 id="storage">Čuvanje i izvoz</h2>
-<p>За преглед половних аутомобила можете да изаберете до четири слике користећи Андроид бирач фотографија. Апликација их обрађује локално и уграђује их са вашим белешкама у ПДФ који сачувате. Не чува посебне трајне копије слика. Примаоци ПДФ-а могу да виде слике и белешке.</p>
+<p>Za pregled polovnog automobila možete izabrati do četiri slike pomoću Android birača fotografija. Aplikacija ih obrađuje lokalno i ugrađuje ih sa vašim beleškama u PDF koji sačuvate. Ne čuva posebne trajne kopije slika. Primaoci PDF-a mogu videti slike i beleške.</p>
 <p>Izveštaji, snimci i servisna knjiga su van automatske rezervne kopije Androida. Podešavanja mogu ući u rezervnu kopiju uređaja. Interne podatke uklanjate brisanjem skladišta aplikacije. Pri izvozu teksta, CSV-a ili PDF-a odabrani servis za skladištenje ili primalac može pristupiti datoteci. Izvezene kopije brišite odvojeno.</p>
 <h3 id="automatic-backup">Automatske rezervne kopije</h3>
 <p>Možete zakazati pravljenje šifrovanih rezervnih kopija u izabranom folderu. Ako je folder u oblaku, provajder može da čuva šifrovane datoteke. Aplikacija lokalno štiti lozinku pomoću sistema Android Keystore. Raspored možete isključiti u aplikaciji. Spoljne kopije, uključujući one u oblaku, izbrišite zasebno.</p>
@@ -124,8 +131,8 @@
 </section>
 <section aria-labelledby="website">
 <h2 id="website">E-pošta i sajt</h2>
-<p>If you email me, I use your address and message to answer your request under Article 6(1)(b) or 6(1)(f) of the GDPR. Задржавам га онолико дуго колико је потребно да обрадим захтев или испуним обавезе задржавања. Адреса користи Гмаил. ГитХуб Пагес хостује ову страницу и обрађује техничке податке о вези, укључујући ИП адресе, ради испоруке и безбедности. That serves my legitimate interest under Article 6(1)(f) of the GDPR. Овај сајт нема сопствене аналитичке скрипте, рекламе или форме.</p>
-<p class="resource"><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Обавештење о приватности ГитХуб-а</a></p>
+<p>Ako mi pošaljete e-poruku, koristim vašu adresu i poruku da odgovorim na vaš zahtev na osnovu člana 6(1)(b) ili 6(1)(f) GDPR-a. Čuvam ih onoliko dugo koliko je potrebno da obradim zahtev ili ispunim zakonske obaveze čuvanja. Adresa koristi Gmail. GitHub Pages hostuje ovu stranicu i obrađuje tehničke podatke o vezi, uključujući IP adrese, radi isporuke i bezbednosti. To služi mom legitimnom interesu na osnovu člana 6(1)(f) GDPR-a. Ovaj sajt nema sopstvene analitičke skripte, oglase ni obrasce.</p>
+<p class="resource"><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Obaveštenje o privatnosti GitHub-a</a></p>
 </section>
 <section aria-labelledby="rights">
 <h2 id="rights">Vaša prava</h2>
